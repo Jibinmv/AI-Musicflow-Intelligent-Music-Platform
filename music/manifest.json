@@ -1,0 +1,1264 @@
+{
+  "tracks": {
+    "5F8ffc8KWKNawllr5WsW0r": {
+      "file": "samples/5F8ffc8KWKNawllr5WsW0r.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Surtada - Remix Brega Funk",
+      "track_artist": "Dad\u00e1 Bolad\u00e3o",
+      "playlist_genre": "edm",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1tNJrcVe6gwLEiZCtprs1u": {
+      "file": "samples/1tNJrcVe6gwLEiZCtprs1u.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "3 Nights",
+      "track_artist": "Dominic Fike",
+      "playlist_genre": "latin",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3X6KN4WFgPYBETFMMX675P": {
+      "file": "samples/3X6KN4WFgPYBETFMMX675P.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "NIGHTTIME (Interlude)",
+      "track_artist": "Russ",
+      "playlist_genre": "r&b",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "2U8tHbOzRICtm1GIg5B1op": {
+      "file": "samples/2U8tHbOzRICtm1GIg5B1op.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Pocas Horas",
+      "track_artist": "Alejo Park",
+      "playlist_genre": "rap",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "66HnjBqHKWinYBFkOBJkTs": {
+      "file": "samples/66HnjBqHKWinYBFkOBJkTs.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "$$$ - Remix",
+      "track_artist": "Saramalacara",
+      "playlist_genre": "rap",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1hoLUVBx0ixX3kn0EX0P5n": {
+      "file": "samples/1hoLUVBx0ixX3kn0EX0P5n.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Kein Wort",
+      "track_artist": "Juju",
+      "playlist_genre": "rap",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3tv697PZNnaQN0Mn2zGhS5": {
+      "file": "samples/3tv697PZNnaQN0Mn2zGhS5.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "A Gente Fez Amor - Ao Vivo",
+      "track_artist": "Gusttavo Lima",
+      "playlist_genre": "edm",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "5nJaS3PEpyPfaWiLxIGtRX": {
+      "file": "samples/5nJaS3PEpyPfaWiLxIGtRX.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Virtual Diva",
+      "track_artist": "Don Omar",
+      "playlist_genre": "latin",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "4Q41paYcm3GNVETL6w6pPo": {
+      "file": "samples/4Q41paYcm3GNVETL6w6pPo.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Mi Llamada",
+      "track_artist": "Rauw Alejandro",
+      "playlist_genre": "rap",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "5icsFs29pVsNjZdv2ckUGP": {
+      "file": "samples/5icsFs29pVsNjZdv2ckUGP.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Virtual Diva",
+      "track_artist": "Don Omar",
+      "playlist_genre": "latin",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "2aLbP76Cm8mFduDuntRit2": {
+      "file": "samples/2aLbP76Cm8mFduDuntRit2.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Never Ending Summer II",
+      "track_artist": "\u30aa\u30e1\u30ac\u30c8\u30e9\u30a4\u30d6",
+      "playlist_genre": "rock",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "2VBYFWgwIlJjyzidPTHQqp": {
+      "file": "samples/2VBYFWgwIlJjyzidPTHQqp.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Gucci Rock N Rolla (feat. Rivers Cuomo & KYLE)",
+      "track_artist": "Snakehips",
+      "playlist_genre": "pop",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "696DnlkuDOXcMAnKlTgXXK": {
+      "file": "samples/696DnlkuDOXcMAnKlTgXXK.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "ROXANNE",
+      "track_artist": "Arizona Zervas",
+      "playlist_genre": "latin",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1ZPWWSwCkxKfqdp4H0RFCo": {
+      "file": "samples/1ZPWWSwCkxKfqdp4H0RFCo.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "ROXANNE",
+      "track_artist": "Arizona Zervas",
+      "playlist_genre": "pop",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "53Z8vzEI2bbqpsSZ8dFSOt": {
+      "file": "samples/53Z8vzEI2bbqpsSZ8dFSOt.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Holdet (feat. NODE)",
+      "track_artist": "Jamaika",
+      "playlist_genre": "rap",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "45f8NLNAthLQqji8lRVuOV": {
+      "file": "samples/45f8NLNAthLQqji8lRVuOV.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Hopeless Boy (feat. David Ortiz)",
+      "track_artist": "King Lil G",
+      "playlist_genre": "latin",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0UWTfRjliDN9O3TY2FpLsU": {
+      "file": "samples/0UWTfRjliDN9O3TY2FpLsU.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "We Rise",
+      "track_artist": "Tom & Dexx",
+      "playlist_genre": "edm",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "65mOk4n0tfrMysFXu12ufx": {
+      "file": "samples/65mOk4n0tfrMysFXu12ufx.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Don't Waste My Time",
+      "track_artist": "Kharfi",
+      "playlist_genre": "pop",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "5stPVcRqb4qixbafP9e8lt": {
+      "file": "samples/5stPVcRqb4qixbafP9e8lt.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Hola - Remix",
+      "track_artist": "Dalex",
+      "playlist_genre": "latin",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "6xKajuvfA6d4mfv7HhxYp2": {
+      "file": "samples/6xKajuvfA6d4mfv7HhxYp2.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Desde Que Te Conoc\u00ed",
+      "track_artist": "Jonna Torres",
+      "playlist_genre": "rap",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3KYYZUOrOvKuOdPhmvchcJ": {
+      "file": "samples/3KYYZUOrOvKuOdPhmvchcJ.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Lovin\u2019",
+      "track_artist": "Hansie",
+      "playlist_genre": "latin",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "5MFAwpOy6NHboIXFCsKiTF": {
+      "file": "samples/5MFAwpOy6NHboIXFCsKiTF.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "El Recuerdo",
+      "track_artist": "Mora",
+      "playlist_genre": "latin",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "7anSoGdgtmJTAPZBzcPhO6": {
+      "file": "samples/7anSoGdgtmJTAPZBzcPhO6.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Cuaderno",
+      "track_artist": "Dalex",
+      "playlist_genre": "rap",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3G7ginVlwmsKqX8upymtWt": {
+      "file": "samples/3G7ginVlwmsKqX8upymtWt.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Favorite Time Of Year",
+      "track_artist": "India.Arie",
+      "playlist_genre": "r&b",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "2XU0oxnq2qxCpomAAuJY8K": {
+      "file": "samples/2XU0oxnq2qxCpomAAuJY8K.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Dance Monkey",
+      "track_artist": "Tones and I",
+      "playlist_genre": "pop",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "5ZULALImTm80tzUbYQYM9d": {
+      "file": "samples/5ZULALImTm80tzUbYQYM9d.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Dance Monkey",
+      "track_artist": "Tones and I",
+      "playlist_genre": "pop",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1rgnBhdG2JDFTbYkYRZAku": {
+      "file": "samples/1rgnBhdG2JDFTbYkYRZAku.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Dance Monkey",
+      "track_artist": "Tones and I",
+      "playlist_genre": "pop",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "421leiR6jKlH5KDdwLYrOs": {
+      "file": "samples/421leiR6jKlH5KDdwLYrOs.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Dance Monkey",
+      "track_artist": "Tones and I",
+      "playlist_genre": "pop",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0etp7oCgGQqZrNyyE03bkL": {
+      "file": "samples/0etp7oCgGQqZrNyyE03bkL.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Todos Ven",
+      "track_artist": "Alex Rose",
+      "playlist_genre": "latin",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0NwlG2Yo9O296mEZmcvEM3": {
+      "file": "samples/0NwlG2Yo9O296mEZmcvEM3.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Ni\u00f1a",
+      "track_artist": "Reyna Tropical",
+      "playlist_genre": "latin",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "2b8fOow8UzyDFAE27YhOZM": {
+      "file": "samples/2b8fOow8UzyDFAE27YhOZM.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Memories",
+      "track_artist": "Maroon 5",
+      "playlist_genre": "pop",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0Dw7uVJBAKCm6dfCoabJV9": {
+      "file": "samples/0Dw7uVJBAKCm6dfCoabJV9.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Cruel",
+      "track_artist": "Jeff Bernat",
+      "playlist_genre": "r&b",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3H3r2nKWa3Yk5gt8xgmsEt": {
+      "file": "samples/3H3r2nKWa3Yk5gt8xgmsEt.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "This City",
+      "track_artist": "Sam Fischer",
+      "playlist_genre": "latin",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1TQXIltqoZ5XXyfCbAeSQQ": {
+      "file": "samples/1TQXIltqoZ5XXyfCbAeSQQ.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Dancing With Your Ghost",
+      "track_artist": "Sasha Sloan",
+      "playlist_genre": "r&b",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "2K8elWg8ihrZRwZJ7Gy6L3": {
+      "file": "samples/2K8elWg8ihrZRwZJ7Gy6L3.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Come Home To Me",
+      "track_artist": "L\u00c9ON",
+      "playlist_genre": "pop",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3cZK124mgXDTPNiSais86X": {
+      "file": "samples/3cZK124mgXDTPNiSais86X.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "If You Don't",
+      "track_artist": "Jonah Baker",
+      "playlist_genre": "pop",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "285pBltuF7vW8TeWk8hdRR": {
+      "file": "samples/285pBltuF7vW8TeWk8hdRR.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Lucid Dreams",
+      "track_artist": "Juice WRLD",
+      "playlist_genre": "r&b",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0X8DcetL926BYiPJYstJTc": {
+      "file": "samples/0X8DcetL926BYiPJYstJTc.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Lucid Dreams",
+      "track_artist": "Juice WRLD",
+      "playlist_genre": "rap",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0s3nnoMeVWz3989MkNQiRf": {
+      "file": "samples/0s3nnoMeVWz3989MkNQiRf.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Lucid Dreams",
+      "track_artist": "Juice WRLD",
+      "playlist_genre": "latin",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "4tOmFSoQA9ji8lTxAbbvq1": {
+      "file": "samples/4tOmFSoQA9ji8lTxAbbvq1.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "I Believe In Love",
+      "track_artist": "Jessie J",
+      "playlist_genre": "r&b",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1srRQirAUdDdgwEkporNB3": {
+      "file": "samples/1srRQirAUdDdgwEkporNB3.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Happy",
+      "track_artist": "Noa Jamir",
+      "playlist_genre": "pop",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "32iYwQ4OYiurnGnOfJ1aEh": {
+      "file": "samples/32iYwQ4OYiurnGnOfJ1aEh.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Lucid Dreams",
+      "track_artist": "Juice WRLD",
+      "playlist_genre": "r&b",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0bYg9bo50gSsH3LtXe2SQn": {
+      "file": "samples/0bYg9bo50gSsH3LtXe2SQn.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "All I Want for Christmas Is You",
+      "track_artist": "Mariah Carey",
+      "playlist_genre": "r&b",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0S3gpZzlT9Hb7CCSV2owX7": {
+      "file": "samples/0S3gpZzlT9Hb7CCSV2owX7.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Mama, I'm Coming Home",
+      "track_artist": "Ozzy Osbourne",
+      "playlist_genre": "rock",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1jImST6hhs1EV45p78RBpM": {
+      "file": "samples/1jImST6hhs1EV45p78RBpM.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Stay",
+      "track_artist": "Cuesh\u00e9",
+      "playlist_genre": "rock",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3zHq9ouUJQFQRf3cm1rRLu": {
+      "file": "samples/3zHq9ouUJQFQRf3cm1rRLu.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Love Me Like You Do - From \"Fifty Shades Of Grey\"",
+      "track_artist": "Ellie Goulding",
+      "playlist_genre": "pop",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "05zCWOpwIUf6JY06gSL6uz": {
+      "file": "samples/05zCWOpwIUf6JY06gSL6uz.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Love Me Like You Do - From \"Fifty Shades Of Grey\"",
+      "track_artist": "Ellie Goulding",
+      "playlist_genre": "edm",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "6x99an9ChMTqfp7HBlx1NC": {
+      "file": "samples/6x99an9ChMTqfp7HBlx1NC.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Creep - The Four Performance",
+      "track_artist": "VINCINT",
+      "playlist_genre": "r&b",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0nbXyq5TXYPCO7pr3N8S4I": {
+      "file": "samples/0nbXyq5TXYPCO7pr3N8S4I.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "The Box",
+      "track_artist": "Roddy Ricch",
+      "playlist_genre": "rap",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "5I1K6LJMvIdV5kpHS8tMkr": {
+      "file": "samples/5I1K6LJMvIdV5kpHS8tMkr.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Grow Up",
+      "track_artist": "Bolier",
+      "playlist_genre": "latin",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "4KDInmaLE3gg13xXfGFT49": {
+      "file": "samples/4KDInmaLE3gg13xXfGFT49.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Tengo Tantas Ganas de Ti",
+      "track_artist": "Arcangel",
+      "playlist_genre": "latin",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "6hEX91iLDiAN9cjeGNMBwO": {
+      "file": "samples/6hEX91iLDiAN9cjeGNMBwO.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Like a Hurricane",
+      "track_artist": "Basixx",
+      "playlist_genre": "latin",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3upKMVrJE7lq34tSqWIPkJ": {
+      "file": "samples/3upKMVrJE7lq34tSqWIPkJ.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Me and You (Radio Edit)",
+      "track_artist": "Martin Silence",
+      "playlist_genre": "edm",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "7sYAS4CpbV90oSemgaEQat": {
+      "file": "samples/7sYAS4CpbV90oSemgaEQat.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "On & On",
+      "track_artist": "Alok",
+      "playlist_genre": "pop",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "5yY9lUy8nbvjM1Uyo1Uqoc": {
+      "file": "samples/5yY9lUy8nbvjM1Uyo1Uqoc.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Life Is Good (feat. Drake)",
+      "track_artist": "Future",
+      "playlist_genre": "rap",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "5uLZgToTLTRBXXcekii3Yo": {
+      "file": "samples/5uLZgToTLTRBXXcekii3Yo.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Intoxicated",
+      "track_artist": "Hitman Sammy Sam",
+      "playlist_genre": "rap",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "48tybOd2kxWaMjnYrEWTvY": {
+      "file": "samples/48tybOd2kxWaMjnYrEWTvY.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Tupac Back (feat. Rick Ross)",
+      "track_artist": "Meek Mill",
+      "playlist_genre": "rap",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0Xw5Jg9aFglPqfH163thrA": {
+      "file": "samples/0Xw5Jg9aFglPqfH163thrA.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Tell Me",
+      "track_artist": "Krept & Konan",
+      "playlist_genre": "r&b",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "4qdgv45EPcQqpQ08tF34f8": {
+      "file": "samples/4qdgv45EPcQqpQ08tF34f8.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Skateboard P",
+      "track_artist": "MadeinTYO",
+      "playlist_genre": "rap",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0BiH40c8QEvMBQm3lrFpZ0": {
+      "file": "samples/0BiH40c8QEvMBQm3lrFpZ0.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Ni Un Fruto",
+      "track_artist": "Denise Rosenthal",
+      "playlist_genre": "latin",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "6K4t31amVTZDgR3sKmwUJJ": {
+      "file": "samples/6K4t31amVTZDgR3sKmwUJJ.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "The Less I Know The Better",
+      "track_artist": "Tame Impala",
+      "playlist_genre": "rock",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1xaTREM89RbIxkcjlpf4Uw": {
+      "file": "samples/1xaTREM89RbIxkcjlpf4Uw.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Heaven Knows I'm Miserable Now - 2011 Remaster",
+      "track_artist": "The Smiths",
+      "playlist_genre": "rock",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1H5N26VqHR4JhuaRKY2I0u": {
+      "file": "samples/1H5N26VqHR4JhuaRKY2I0u.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Heaven Knows I'm Miserable Now - 2011 Remaster",
+      "track_artist": "The Smiths",
+      "playlist_genre": "rock",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3jUTjCISntIUFL8jnAjzgc": {
+      "file": "samples/3jUTjCISntIUFL8jnAjzgc.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Fallen Leaves",
+      "track_artist": "Billy Talent",
+      "playlist_genre": "rock",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "2E32QoPYNwwQLpwlSCyIhX": {
+      "file": "samples/2E32QoPYNwwQLpwlSCyIhX.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Es Imposible",
+      "track_artist": "Funky",
+      "playlist_genre": "latin",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1tjHKKI0r82IB5KL29whHs": {
+      "file": "samples/1tjHKKI0r82IB5KL29whHs.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Panic Station",
+      "track_artist": "Muse",
+      "playlist_genre": "rock",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "4u7EnebtmKWzUH433cf5Qv": {
+      "file": "samples/4u7EnebtmKWzUH433cf5Qv.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Bohemian Rhapsody - 2011 Mix",
+      "track_artist": "Queen",
+      "playlist_genre": "rock",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1AhDOtG9vPSOmsWgNW0BEY": {
+      "file": "samples/1AhDOtG9vPSOmsWgNW0BEY.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Bohemian Rhapsody - Remastered 2011",
+      "track_artist": "Queen",
+      "playlist_genre": "rock",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1mhVXWduD8ReDwusfaHNwU": {
+      "file": "samples/1mhVXWduD8ReDwusfaHNwU.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Tell Your Friends",
+      "track_artist": "The Weeknd",
+      "playlist_genre": "r&b",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "28YLWwEB6xnJQYN7e062rH": {
+      "file": "samples/28YLWwEB6xnJQYN7e062rH.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Tell Your Friends",
+      "track_artist": "The Weeknd",
+      "playlist_genre": "r&b",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "03qLoMUX19sxaOwvLcKhJG": {
+      "file": "samples/03qLoMUX19sxaOwvLcKhJG.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Beautiful",
+      "track_artist": "Daniel Johnson",
+      "playlist_genre": "r&b",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "37sATnMqADzYq0phTcUD0t": {
+      "file": "samples/37sATnMqADzYq0phTcUD0t.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "How Did It Come to This?",
+      "track_artist": "Arena",
+      "playlist_genre": "rock",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0sf12qNH5qcw8qpgymFOqD": {
+      "file": "samples/0sf12qNH5qcw8qpgymFOqD.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Blinding Lights",
+      "track_artist": "The Weeknd",
+      "playlist_genre": "pop",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "25OE5Bx7Vjo3aVmQjJWXGG": {
+      "file": "samples/25OE5Bx7Vjo3aVmQjJWXGG.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Can't Breathe",
+      "track_artist": "Fefe Dobson",
+      "playlist_genre": "pop",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "7iYMW4Ww40RAbfeccmzMQa": {
+      "file": "samples/7iYMW4Ww40RAbfeccmzMQa.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Part-Time Lover",
+      "track_artist": "Dabin",
+      "playlist_genre": "edm",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1Tlk5UV5vbff34BPJHCaZy": {
+      "file": "samples/1Tlk5UV5vbff34BPJHCaZy.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "The Mother We Share",
+      "track_artist": "CHVRCHES",
+      "playlist_genre": "pop",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "2rY8KKXTr9XOMn0IdpBBXm": {
+      "file": "samples/2rY8KKXTr9XOMn0IdpBBXm.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Got You There",
+      "track_artist": "Matrix & Futurebound",
+      "playlist_genre": "edm",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "4iGBPovu7Hy7TUg6Wk6pjt": {
+      "file": "samples/4iGBPovu7Hy7TUg6Wk6pjt.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "The Dirt (Est. 1981) [feat. Machine Gun Kelly]",
+      "track_artist": "M\u00f6tley Cr\u00fce",
+      "playlist_genre": "rock",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "57vxBYXtHMk6H1aD29V7PU": {
+      "file": "samples/57vxBYXtHMk6H1aD29V7PU.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Heartless",
+      "track_artist": "The Weeknd",
+      "playlist_genre": "pop",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0v1fwr2J4yuInxUpPaEd7j": {
+      "file": "samples/0v1fwr2J4yuInxUpPaEd7j.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Evil Twin",
+      "track_artist": "THE TRASH MERMAIDS",
+      "playlist_genre": "rap",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "5xpScO7frkFncHij08H2C8": {
+      "file": "samples/5xpScO7frkFncHij08H2C8.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Cold Blood (feat. Jeffrey James)",
+      "track_artist": "Tungevaag",
+      "playlist_genre": "edm",
+      "cluster": 3,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "48lOCW4IXLIS1h4nzA0tV0": {
+      "file": "samples/48lOCW4IXLIS1h4nzA0tV0.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "On My Own",
+      "track_artist": "BRAN",
+      "playlist_genre": "rap",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "5qsKdwDWbhNTygUO4mGpix": {
+      "file": "samples/5qsKdwDWbhNTygUO4mGpix.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "We Won't Be Alone (feat. Laura Brehm)",
+      "track_artist": "Feint",
+      "playlist_genre": "edm",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "7MB3TlGuV2oDvmkZyK7NDW": {
+      "file": "samples/7MB3TlGuV2oDvmkZyK7NDW.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Redrum (feat. Felix Snow) - What So Not Remix",
+      "track_artist": "Era Istrefi",
+      "playlist_genre": "edm",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "21jGcNKet2qwijlDFuPiPb": {
+      "file": "samples/21jGcNKet2qwijlDFuPiPb.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Circles",
+      "track_artist": "Post Malone",
+      "playlist_genre": "pop",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "51MMC5DogGZAnHil5HQAXg": {
+      "file": "samples/51MMC5DogGZAnHil5HQAXg.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Circles",
+      "track_artist": "Post Malone",
+      "playlist_genre": "r&b",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "4VginDwYTP2eaHJzO0QMjG": {
+      "file": "samples/4VginDwYTP2eaHJzO0QMjG.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Circles",
+      "track_artist": "Post Malone",
+      "playlist_genre": "pop",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "4OmDYC629aN4NCQvNcds0F": {
+      "file": "samples/4OmDYC629aN4NCQvNcds0F.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Waking up Alive",
+      "track_artist": "LIZOT",
+      "playlist_genre": "edm",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0BiGd2FNDQ0eh79ZHfp6tS": {
+      "file": "samples/0BiGd2FNDQ0eh79ZHfp6tS.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "All I Wanna Do",
+      "track_artist": "Martin Jensen",
+      "playlist_genre": "pop",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "7y9iMe8SOB6z3NoHE2OfXl": {
+      "file": "samples/7y9iMe8SOB6z3NoHE2OfXl.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Bad At Love",
+      "track_artist": "Halsey",
+      "playlist_genre": "pop",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3yOlyBJuViE2YSGn3nVE1K": {
+      "file": "samples/3yOlyBJuViE2YSGn3nVE1K.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "My Oh My (feat. DaBaby)",
+      "track_artist": "Camila Cabello",
+      "playlist_genre": "pop",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "4lTLA56cAilcRXpZWCWyS2": {
+      "file": "samples/4lTLA56cAilcRXpZWCWyS2.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Feel Up",
+      "track_artist": "Pia Mia",
+      "playlist_genre": "r&b",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "72Bz4ciRZPBcVSw0nrZDHi": {
+      "file": "samples/72Bz4ciRZPBcVSw0nrZDHi.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Do It Again",
+      "track_artist": "Pia Mia",
+      "playlist_genre": "pop",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1cL3ucXzG2hj3XOUPIWdvZ": {
+      "file": "samples/1cL3ucXzG2hj3XOUPIWdvZ.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Feelings",
+      "track_artist": "Lauv",
+      "playlist_genre": "pop",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0y675KDleCZEudjoeL1sQQ": {
+      "file": "samples/0y675KDleCZEudjoeL1sQQ.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Feelings",
+      "track_artist": "Lauv",
+      "playlist_genre": "pop",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "52AtuDhDYHavraoyirpylv": {
+      "file": "samples/52AtuDhDYHavraoyirpylv.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Temporary",
+      "track_artist": "Ella Vos",
+      "playlist_genre": "pop",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "7k4t7uLgtOxPwTpFmtJNTY": {
+      "file": "samples/7k4t7uLgtOxPwTpFmtJNTY.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Tusa",
+      "track_artist": "KAROL G",
+      "playlist_genre": "pop",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "5ZiI3uQ0bjorQcIDsFmGDv": {
+      "file": "samples/5ZiI3uQ0bjorQcIDsFmGDv.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Throwback",
+      "track_artist": "Brytiago",
+      "playlist_genre": "latin",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "6EQ4orawx8eo0aXH0pOKLE": {
+      "file": "samples/6EQ4orawx8eo0aXH0pOKLE.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Skew It on the Bar-B",
+      "track_artist": "OutKast",
+      "playlist_genre": "rap",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "63JtyRFsZqi6Rf61T48YRJ": {
+      "file": "samples/63JtyRFsZqi6Rf61T48YRJ.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Nur noch Gucci",
+      "track_artist": "Capital Bra",
+      "playlist_genre": "rap",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "2Zzapdhb1sBgauvg54dWXD": {
+      "file": "samples/2Zzapdhb1sBgauvg54dWXD.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Prrrum - Remix",
+      "track_artist": "Cosculluela",
+      "playlist_genre": "latin",
+      "cluster": 1,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3CwylNBnGIfYLy0pbCTL76": {
+      "file": "samples/3CwylNBnGIfYLy0pbCTL76.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Shot Down",
+      "track_artist": "DMX",
+      "playlist_genre": "rap",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "2Fxmhks0bxGSBdJ92vM42m": {
+      "file": "samples/2Fxmhks0bxGSBdJ92vM42m.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "bad guy",
+      "track_artist": "Billie Eilish",
+      "playlist_genre": "pop",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "5kuUOpHZlZjL8b7HXkxRsm": {
+      "file": "samples/5kuUOpHZlZjL8b7HXkxRsm.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Lux\u00faria",
+      "track_artist": "Xam\u00e3",
+      "playlist_genre": "rap",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3qBHrfOyCLOs3Oe2a9BN9H": {
+      "file": "samples/3qBHrfOyCLOs3Oe2a9BN9H.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Speedboat",
+      "track_artist": "Payy",
+      "playlist_genre": "rap",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "6Ik9aiuaoEYxsEKGdQaEJB": {
+      "file": "samples/6Ik9aiuaoEYxsEKGdQaEJB.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "California",
+      "track_artist": "Childish Gambino",
+      "playlist_genre": "r&b",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3enjxX3aOAsFyaKeH1O9jO": {
+      "file": "samples/3enjxX3aOAsFyaKeH1O9jO.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Sound Bwoy Bureill",
+      "track_artist": "Smif-N-Wessun",
+      "playlist_genre": "rap",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "6uIynqVA0BicAxnCCRlaRX": {
+      "file": "samples/6uIynqVA0BicAxnCCRlaRX.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "SenSei",
+      "track_artist": "Trill Pem",
+      "playlist_genre": "rap",
+      "cluster": 2,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "4Clmg1g8n2yBYG13Z1oSdG": {
+      "file": "samples/4Clmg1g8n2yBYG13Z1oSdG.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Baila Conmigo (feat. Kelly Ruiz)",
+      "track_artist": "Dayvi",
+      "playlist_genre": "latin",
+      "cluster": 4,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "7eV9ueaDltzZ9TVAeFRoVZ": {
+      "file": "samples/7eV9ueaDltzZ9TVAeFRoVZ.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Keep It Coming",
+      "track_artist": "King Arthur",
+      "playlist_genre": "edm",
+      "cluster": 4,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1dC342UiUrvyKBUsubsXQY": {
+      "file": "samples/1dC342UiUrvyKBUsubsXQY.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Centipede",
+      "track_artist": "Seth Hills",
+      "playlist_genre": "edm",
+      "cluster": 0,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "5ObZjs0xpRyatTzb8TlbTt": {
+      "file": "samples/5ObZjs0xpRyatTzb8TlbTt.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "The Great News",
+      "track_artist": "Glenn Gatsby",
+      "playlist_genre": "edm",
+      "cluster": 4,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "5o84LEb5HomrkUXZPrQJJH": {
+      "file": "samples/5o84LEb5HomrkUXZPrQJJH.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Living On Video",
+      "track_artist": "Generation DJ",
+      "playlist_genre": "edm",
+      "cluster": 4,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3i0kc7JRQjU25HP1CybBYU": {
+      "file": "samples/3i0kc7JRQjU25HP1CybBYU.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Game Over",
+      "track_artist": "Tom Crusher",
+      "playlist_genre": "edm",
+      "cluster": 4,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "6ho0GyrWZN3mhi9zVRW7xi": {
+      "file": "samples/6ho0GyrWZN3mhi9zVRW7xi.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Losing It",
+      "track_artist": "FISHER",
+      "playlist_genre": "edm",
+      "cluster": 4,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "05LvE6ySn6hEcHdAJ7N19z": {
+      "file": "samples/05LvE6ySn6hEcHdAJ7N19z.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Losing It",
+      "track_artist": "FISHER",
+      "playlist_genre": "edm",
+      "cluster": 4,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "2xcbiKAv7KQZhQpAFJmucE": {
+      "file": "samples/2xcbiKAv7KQZhQpAFJmucE.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "The Sermon",
+      "track_artist": "Tchami",
+      "playlist_genre": "edm",
+      "cluster": 4,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "0Ri3VNPcfe3UddOnfvyCgC": {
+      "file": "samples/0Ri3VNPcfe3UddOnfvyCgC.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Lie Machine",
+      "track_artist": "En-Ten",
+      "playlist_genre": "edm",
+      "cluster": 4,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "7GL2SOvJXs8QVLX0cUADeq": {
+      "file": "samples/7GL2SOvJXs8QVLX0cUADeq.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Count On You - ATFC's C-thru Remix",
+      "track_artist": "Autoerotique",
+      "playlist_genre": "edm",
+      "cluster": 4,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "4k8EevES7UPGwTwPdQyEDB": {
+      "file": "samples/4k8EevES7UPGwTwPdQyEDB.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Crush - Silvio Luz Remix",
+      "track_artist": "Andrew Mathers",
+      "playlist_genre": "latin",
+      "cluster": 4,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3ZCTVFBt2Brf31RLEnCkWJ": {
+      "file": "samples/3ZCTVFBt2Brf31RLEnCkWJ.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "everything i wanted",
+      "track_artist": "Billie Eilish",
+      "playlist_genre": "pop",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "63zCFKF73wPvX7x4c6s3ko": {
+      "file": "samples/63zCFKF73wPvX7x4c6s3ko.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "aural sex",
+      "track_artist": "less.people",
+      "playlist_genre": "rap",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "3Y4rUyw7XBCK6hGHCOt6rp": {
+      "file": "samples/3Y4rUyw7XBCK6hGHCOt6rp.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Call It Fate, Call It Karma",
+      "track_artist": "The Strokes",
+      "playlist_genre": "rock",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "5A7FKtfUqykPsmQ1wMZLDo": {
+      "file": "samples/5A7FKtfUqykPsmQ1wMZLDo.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Lagoon",
+      "track_artist": "Laura Misch",
+      "playlist_genre": "pop",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "6rWDuBEVXDWrSNS47sONNQ": {
+      "file": "samples/6rWDuBEVXDWrSNS47sONNQ.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "Twosteps",
+      "track_artist": "Jonny Joel",
+      "playlist_genre": "edm",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    },
+    "1RxUJSZWgxUBMAk26fnFfl": {
+      "file": "samples/1RxUJSZWgxUBMAk26fnFfl.wav",
+      "format": "wav",
+      "duration_sec": 10.0,
+      "track_name": "By the Pool",
+      "track_artist": "Palomo Wendel",
+      "playlist_genre": "r&b",
+      "cluster": 5,
+      "license": "Locally synthesized royalty-free preview (tempo/key/mode derived from dataset metadata)"
+    }
+  }
+}
