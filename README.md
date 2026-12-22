@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # AI MusicFlow — Intelligent Music Streaming & Recommendation Platform
 
 AI MusicFlow is a Spotify-inspired full-stack music streaming and discovery platform powered by your pre-trained **K-Means** (`kmeans.pkl`) and **Cosine KNN** (`knn.pkl`) models over the 28,352-track Spotify dataset (`songs_data.csv`).
@@ -193,7 +193,7 @@ AI_MusicFlow/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai-musicflow-intelligent-music-platform.git
+git clone https://github.com/Jibinmv/AI-Musicflow-Intelligent-Music-Platform.git
 cd ai-musicflow-intelligent-music-platform
 ```
 
@@ -314,13 +314,10 @@ Test the following before deployment:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Jibin M V**
 
 AI MusicFlow – Intelligent Music Streaming & Recommendation Platform
 
 Built with Python, Machine Learning, React and FastAPI.
 
----
-
-*Discover smarter. Listen longer. Explore beyond your playlist.*
->>>>>>> 1b4800a92cdd3efb839b95a68760dff59dc8e058
+-
